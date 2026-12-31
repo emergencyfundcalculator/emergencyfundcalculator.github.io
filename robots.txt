@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emergencyfundcalculator.github.io/sitemap.xml
